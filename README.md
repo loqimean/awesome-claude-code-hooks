@@ -57,6 +57,7 @@ Hooks that block destructive commands, exfiltration attempts, or unsafe file acc
 - [wangbooth/Claude-Code-Guardrails](https://github.com/wangbooth/Claude-Code-Guardrails) — protective hooks preventing accidental code loss via branch protection, automatic checkpointing, and safe commit squashing.
 - [randommonicle/claude-skills](https://github.com/randommonicle/claude-skills) — a four-layer architecture of guardrail hooks and norms distilled from real shipped defects across four production codebases.
 - [yurukusa/cc-safe-setup](https://github.com/yurukusa/cc-safe-setup) — interactive installer for `PreToolUse`/`PostToolUse`/`SessionStart`/`Stop`/`SubagentStop` hooks that block destructive commands (`rm -rf`, force-push, `git reset --hard`, secret writes) at the tool boundary, with plugin variants for git protection, credential guarding, and token budgets.
+- [z99wE/soloknuckle](https://github.com/z99wE/soloknuckle) — `init`-scaffolded git hooks plus MCP tools for secret scanning, a destructive-command firewall, mutation scoring and flaky-test detection before commit/push.
 
 ## Notification Hooks
 
