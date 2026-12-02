@@ -67,6 +67,7 @@ Send a ping to Slack, Telegram, desktop notification center, etc. when Claude ne
 
 ## Observability & Logging Hooks
 
+- [alexeyw/lot-map](https://github.com/alexeyw/lot-map) — plugin that draws a live map beside the chat where tool calls, subagents, and skills pulse as they run, and shows when your settings hooks block a call, ask for permission, or inject context.
 - [coleam00/claude-memory-compiler](https://github.com/coleam00/claude-memory-compiler) — hooks capture full sessions, an LLM compiler distills them into a structured, cross-referenced project knowledge base.
 - [disler/claude-code-hooks-multi-agent-observability](https://github.com/disler/claude-code-hooks-multi-agent-observability) — real-time dashboard for monitoring multiple Claude Code agents via hook event tracking.
 - [hansipie/ecotokens](https://github.com/hansipie/ecotokens) — `PreToolUse`/`PostToolUse` hooks filter and compress shell output, file reads, and grep results before they hit the model, with a TUI dashboard tracking token savings per project.
