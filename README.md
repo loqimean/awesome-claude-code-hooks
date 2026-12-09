@@ -50,8 +50,10 @@ Hooks that block destructive commands, exfiltration attempts, or unsafe file acc
 - [li-zhixin/claude-ignore](https://github.com/li-zhixin/claude-ignore) — `PreToolUse` hook that blocks Claude from reading files matching `.claudeignore` patterns, mirroring `.gitignore` semantics.
 - [liberzon/claude-hooks](https://github.com/liberzon/claude-hooks) — `PreToolUse` hook that decomposes compound bash commands and checks each sub-command individually against allow/deny permission patterns.
 - [MaxwellCalkin/sentinel-ai](https://github.com/MaxwellCalkin/sentinel-ai) — safety guardrails that use fast scanners to detect prompt injection, PII, and code vulnerabilities.
+- [mcncarl/agent-desktop-router](https://github.com/mcncarl/agent-desktop-router) — `PreToolUse` hook plus a CoreGraphics window check that stops agents from clicking into private chats, password managers, and Notification Center on macOS; also covers Codex and Antigravity.
 - [Pantheon-Security/medusa](https://github.com/Pantheon-Security/medusa) — scans `.claude/` hooks, permissions, and skills for compromise before you clone/run a repo; 40,000+ attack-signature patterns.
 - [sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge) — 6-layer security hook stack bundled into a full Claude Code plugin framework.
+- [SebastienDegodez/skraft-plugin](https://github.com/SebastienDegodez/skraft-plugin) — fail-closed guardrail hooks for a RESEARCH → DESIGN → DISTILL → DELIVER pipeline; they block out-of-order sub-agent dispatch, unloaded mandatory skills, and phase advances without an artifact, an `APPROVED` verdict, and a verified commit.
 - [tillmeier/claude-code-guardrails](https://github.com/tillmeier/claude-code-guardrails) — guardrail hooks derived from real incidents, paired with a plan→implement→verify→crosscheck loop, backed by 35 bats tests and measured hook overhead.
 - [ulukaya/pawl](https://github.com/ulukaya/pawl) — deterministic `PreToolUse`/`Stop` gates for Claude Code, Codex and Antigravity that refuse home/root deletions (following scripts, Makefiles and `npm run`), ask before destructive git and credential reads, block token egress, and auto-approve provably read-only commands; stdlib Python, no network.
 - [wangbooth/Claude-Code-Guardrails](https://github.com/wangbooth/Claude-Code-Guardrails) — protective hooks preventing accidental code loss via branch protection, automatic checkpointing, and safe commit squashing.
@@ -67,6 +69,7 @@ Send a ping to Slack, Telegram, desktop notification center, etc. when Claude ne
 
 ## Observability & Logging Hooks
 
+- [alexeyw/lot-map](https://github.com/alexeyw/lot-map) — plugin that draws a live map beside the chat; tool calls, model steps, subagents, and settings hooks (refusals, permission prompts, added context) light up as they happen, all local.
 - [coleam00/claude-memory-compiler](https://github.com/coleam00/claude-memory-compiler) — hooks capture full sessions, an LLM compiler distills them into a structured, cross-referenced project knowledge base.
 - [disler/claude-code-hooks-multi-agent-observability](https://github.com/disler/claude-code-hooks-multi-agent-observability) — real-time dashboard for monitoring multiple Claude Code agents via hook event tracking.
 - [hansipie/ecotokens](https://github.com/hansipie/ecotokens) — `PreToolUse`/`PostToolUse` hooks filter and compress shell output, file reads, and grep results before they hit the model, with a TUI dashboard tracking token savings per project.
