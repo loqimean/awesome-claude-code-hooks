@@ -104,6 +104,7 @@ Send a ping to Slack, Telegram, desktop notification center, etc. when Claude ne
 - [CloudAI-X/claude-workflow-v2](https://github.com/CloudAI-X/claude-workflow-v2) — plugin bundling 14 hooks (formatting, security, metrics, notifications) with 7 agents, 26 commands, and 14 skills in one marketplace install.
 - [composio-community/awesome-claude-plugins](https://github.com/composio-community/awesome-claude-plugins) — curated Claude Code plugins that bundle hooks with commands/agents/MCP servers.
 - [davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) — hub for finding hooks alongside skills, agents, commands, and marketplace plugins.
+- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) — registry and CLI with 63 ready-made hooks (conventional commits, blocking direct pushes, and more) that install into your settings with `npx claude-code-templates --hook <name>`.
 - [fcakyon/claude-codex-settings](https://github.com/fcakyon/claude-codex-settings) — battle-tested hook configs across Claude Code, Codex, and Cursor.
 - [ITW-Creative-Works/workkit](https://github.com/ITW-Creative-Works/workkit) — issue-pipeline plugin with 28 hooks in four groups (safety, docs, manager, workflow) that gate commits on Conventional Commits and test proof, guard vendor files, and keep GitHub issue labels in step with the work.
 - [kyu1204/oh-my-harness](https://github.com/kyu1204/oh-my-harness) — generates a catalog of enforcement hooks (TDD guard, branch guard, command guard, commit-test gate, auto-lint, auto-PR) from a plain-English project description, with `omh sync --check` as a CI drift gate.
@@ -119,6 +120,7 @@ Hooks designed to work across Claude Code, Codex, Cursor, Gemini CLI, and other 
 - [JakeSelby/model-citizen](https://github.com/JakeSelby/model-citizen) — a control plane that projects your hooks, guardrails, and telemetry rules into Claude Code and Codex.
 - [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) — cross-runtime guardrail hook (Claude Code, Codex, Cursor, Gemini CLI, Hermes Agent, and more).
 - [Kruhlikau/subagent-tuner](https://github.com/Kruhlikau/subagent-tuner) — a `tool.call` hook on the Agent tool that sets the model and reasoning effort of each Claude Code subagent: asks first, recommends by task kind, or applies a saved default over what the agent requested.
+- [LeeYudok/agents-scaffold](https://github.com/LeeYudok/agents-scaffold) — one command installs hooks plus a git pre-commit gate (blocks staged `.env` files and failing checks); a single `hooks.json` generates the Claude Code, Codex, and Antigravity configs.
 
 ## Contributing
 
