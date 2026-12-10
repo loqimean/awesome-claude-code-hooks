@@ -70,6 +70,7 @@ Send a ping to Slack, Telegram, desktop notification center, etc. when Claude ne
 - [coleam00/claude-memory-compiler](https://github.com/coleam00/claude-memory-compiler) — hooks capture full sessions, an LLM compiler distills them into a structured, cross-referenced project knowledge base.
 - [disler/claude-code-hooks-multi-agent-observability](https://github.com/disler/claude-code-hooks-multi-agent-observability) — real-time dashboard for monitoring multiple Claude Code agents via hook event tracking.
 - [hansipie/ecotokens](https://github.com/hansipie/ecotokens) — `PreToolUse`/`PostToolUse` hooks filter and compress shell output, file reads, and grep results before they hit the model, with a TUI dashboard tracking token savings per project.
+- [work-address/dashboard](https://github.com/work-address/dashboard/tree/main/packages/agent-tracker) — Claude Code lifecycle hooks record session timing for client-project reports.
 
 ## Git & Commit Hooks
 
