@@ -50,6 +50,7 @@ Hooks that block destructive commands, exfiltration attempts, or unsafe file acc
 - [li-zhixin/claude-ignore](https://github.com/li-zhixin/claude-ignore) — `PreToolUse` hook that blocks Claude from reading files matching `.claudeignore` patterns, mirroring `.gitignore` semantics.
 - [liberzon/claude-hooks](https://github.com/liberzon/claude-hooks) — `PreToolUse` hook that decomposes compound bash commands and checks each sub-command individually against allow/deny permission patterns.
 - [MaxwellCalkin/sentinel-ai](https://github.com/MaxwellCalkin/sentinel-ai) — safety guardrails that use fast scanners to detect prompt injection, PII, and code vulnerabilities.
+- [Murphy2909/claude-code-secrets-guard](https://github.com/Murphy2909/claude-code-secrets-guard) — single-file Node `PreToolUse` hook that blocks reading, searching, and editing credential files such as `.env` and key files; no dependencies, tests included.
 - [Pantheon-Security/medusa](https://github.com/Pantheon-Security/medusa) — scans `.claude/` hooks, permissions, and skills for compromise before you clone/run a repo; 40,000+ attack-signature patterns.
 - [sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge) — 6-layer security hook stack bundled into a full Claude Code plugin framework.
 - [tillmeier/claude-code-guardrails](https://github.com/tillmeier/claude-code-guardrails) — guardrail hooks derived from real incidents, paired with a plan→implement→verify→crosscheck loop, backed by 35 bats tests and measured hook overhead.
