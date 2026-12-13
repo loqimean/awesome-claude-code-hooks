@@ -64,6 +64,7 @@ Send a ping to Slack, Telegram, desktop notification center, etc. when Claude ne
 
 - [disler/claude-code-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery) — includes `Notification` and `Stop` hook examples with TTS + desktop notification dispatch.
 - [shanraisshan/claude-code-hooks](https://github.com/shanraisshan/claude-code-hooks) — adds a distinct voice announcement per hook event so you know what Claude is doing without watching the terminal.
+- [resandy008-ship-it/dering](https://github.com/resandy008-ship-it/dering) — `Stop` + `UserPromptSubmit` hooks that ring your Android phone full screen when a session has waited 2.5 minutes for you and the wait would cost something; you answer by voice and the answer goes into that session's next prompt. Self-hosted.
 
 ## Observability & Logging Hooks
 
