@@ -62,6 +62,7 @@ Hooks that block destructive commands, exfiltration attempts, or unsafe file acc
 
 Send a ping to Slack, Telegram, desktop notification center, etc. when Claude needs input or finishes a task.
 
+- [ac-bridge/claude-codex-notify-hooks](https://github.com/ac-bridge/claude-codex-notify-hooks) — zero-dependency Windows, macOS, Linux, and ntfy.sh phone notification hooks, custom `statusLine` scripts, safer permission presets, and a read-only `hook-doctor.mjs` for Claude Code and Codex.
 - [disler/claude-code-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery) — includes `Notification` and `Stop` hook examples with TTS + desktop notification dispatch.
 - [shanraisshan/claude-code-hooks](https://github.com/shanraisshan/claude-code-hooks) — adds a distinct voice announcement per hook event so you know what Claude is doing without watching the terminal.
 
