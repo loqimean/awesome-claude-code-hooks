@@ -99,6 +99,7 @@ Send a ping to Slack, Telegram, desktop notification center, etc. when Claude ne
 - [kennywu411-dev/honestly](https://github.com/kennywu411-dev/honestly) — `Stop` and `PreToolUse` hooks that hold a reply claiming tests pass, pushed or built when no check ran after the agent's last edit, and refuse pipes like `pytest | tail` that hide a failing exit code.
 - [krishansubudhi/ratchet](https://github.com/krishansubudhi/ratchet) — `Stop` hook that won't let the turn end while the repo's code is over a line budget recorded by `ratchet init`; the agent has to delete code or ask a human for a logged grant. The plugin version adds a `PostToolUse` meter that warns as soon as an edit goes over.
 - [severity1/claude-code-prompt-improver](https://github.com/severity1/claude-code-prompt-improver) — `UserPromptSubmit` hook that rewrites loose prompts into precise ones before Claude sees them.
+- [taipei49314/checkwash](https://github.com/taipei49314/checkwash) — Local, no-LLM CLI that flags loosened asserts, skipped tests, and weakened CI checks in a Git diff, with official Claude Code Stop and PreToolUse hooks (`checkwash hook install --agent claude-code --local`).
 
 ## Voice / TTS Hooks
 
