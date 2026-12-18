@@ -70,6 +70,7 @@ Hooks that block destructive commands, exfiltration attempts, or unsafe file acc
 - [randommonicle/claude-skills](https://github.com/randommonicle/claude-skills) — a four-layer architecture of guardrail hooks and norms distilled from real shipped defects across four production codebases.
 - [yomachichi/operator-guardrails](https://github.com/yomachichi/operator-guardrails) — `PreToolUse` hook (also packaged as a Claude Code plugin) that blocks money-moving shell commands (ad budgets, refunds, Stripe calls, discount codes) unless they run through a wrapper you approve, refuses destructive ones (`DROP TABLE`, `rm -rf` on root/home, force-push to `main`), and halts all spending while a `STOP` file exists; stdlib Python, no network.
 - [yurukusa/cc-safe-setup](https://github.com/yurukusa/cc-safe-setup) — interactive installer for `PreToolUse`/`PostToolUse`/`SessionStart`/`Stop`/`SubagentStop` hooks that block destructive commands (`rm -rf`, force-push, `git reset --hard`, secret writes) at the tool boundary, with plugin variants for git protection, credential guarding, and token budgets.
+- [49Agents/browser-use-permission-layer](https://github.com/49Agents/browser-use-permission-layer) — Claude Code hook for browser tools that lets safe steps through and asks for sign-off before steps that pay, send, delete, upload or accept terms.
 
 ## Notification Hooks
 
