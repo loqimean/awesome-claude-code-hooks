@@ -123,6 +123,7 @@ Send a ping to Slack, Telegram, desktop notification center, etc. when Claude ne
 - [SethGammon/Citadel](https://github.com/SethGammon/Citadel) — persistent project memory, intent routing, safety hooks, and cost telemetry as one operating layer.
 - [shimo4228/harness-scope](https://github.com/shimo4228/harness-scope) — a mod whose `prompt.context`, `prompt.attachment`, `agent.offer` and `tool.call` hooks hide global skills, agents, rules files and tools per repo through named profiles, so each repo's context carries only what it uses.
 - [team-humaki/token-diet-lite](https://github.com/team-humaki/token-diet-lite) — single-file, stdlib-only Python `PreToolUse` hook that blocks full reads of lockfiles, minified bundles, `node_modules`/`.venv` files and binaries, telling Claude to grep or read a narrow range instead.
+- [taberfin/memoryvault-lite](https://github.com/taberfin/memoryvault-lite) — a `SessionStart` hook that loads your rules, project overview and last session result from a plain Markdown (Obsidian) folder and lists every other note as a one-line index, under a fixed byte budget so the start context stays small.
 
 ## Frameworks & Toolkits (bundle many hooks)
 
