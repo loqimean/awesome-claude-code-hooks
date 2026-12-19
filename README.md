@@ -154,6 +154,7 @@ Send a ping to Slack, Telegram, desktop notification center, etc. when Claude ne
 Hooks designed to work across Claude Code, Codex, Cursor, Gemini CLI, and other agent runtimes.
 
 - [first-fluke/oh-my-agent](https://github.com/first-fluke/oh-my-agent) — stop-hook gates and independent judges verifying agent work by artifacts, across multiple agent runtimes.
+- [H0777/skillveer](https://github.com/H0777/skillveer) — local project hooks for Claude Code, Gemini CLI and Codex that warn about shell commands and edits without sending file contents or command text in the alert.
 - [JakeSelby/model-citizen](https://github.com/JakeSelby/model-citizen) — a control plane that projects your hooks, guardrails, and telemetry rules into Claude Code and Codex.
 - [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) — cross-runtime guardrail hook (Claude Code, Codex, Cursor, Gemini CLI, Hermes Agent, and more).
 - [Kruhlikau/subagent-tuner](https://github.com/Kruhlikau/subagent-tuner) — a `tool.call` hook on the Agent tool that sets the model and reasoning effort of each Claude Code subagent: asks first, recommends by task kind, or applies a saved default over what the agent requested.
