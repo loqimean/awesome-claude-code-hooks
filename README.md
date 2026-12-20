@@ -103,6 +103,7 @@ Send a ping to Slack, Telegram, desktop notification center, etc. when Claude ne
 - [blader/taskmaster](https://github.com/blader/taskmaster) — `Stop` hook that keeps the agent working until all plan items and user requests are fully complete, rather than stopping early.
 - [malaysherasia-ai/claude-never-again](https://github.com/malaysherasia-ai/claude-never-again) — turns each bug you fix into a `PreToolUse` hook on `git commit` that blocks the mistake (warn first, then deny after five correct fires), also run from git’s own pre-commit; the rest become one capped line in LESSONS.md.
 - [parcadei/Continuous-Claude-v3](https://github.com/parcadei/Continuous-Claude-v3) — hooks maintain ledgers/handoffs for context continuity across sessions and commits.
+- [ramkg/wt-guard](https://github.com/ramkg/wt-guard) — `WorktreeCreate` hook wrapper (`.mjs` for Windows/cross-platform and `.sh` for Bash) and CLI that runs pairwise `git merge-tree --write-tree`, baseline-diffed `tsc --noEmit`, migration prefix, lockfile divergence, dev port, and redacted `.env` DB target checks across parallel git worktrees; diagnostics route to `stderr` so `stdout` stays strictly reserved for the created worktree path, and `WT_GUARD_STRICT=1` rolls back on warnings.
 
 ## Formatting / Linting / Testing Gates
 
