@@ -106,6 +106,7 @@ Send a ping to Slack, Telegram, desktop notification center, etc. when Claude ne
 
 ## Formatting / Linting / Testing Gates
 
+- [adidotai/liarliar](https://github.com/adidotai/liarliar) — `Stop` hook that checks the receipt at the end of a turn against a log of the commands that really ran, and sends Claude back (at most twice) when a cited command is missing, older than the last edit, or failed.
 - [ai-guard-dev/eslint-plugin-ai-guard](https://github.com/ai-guard-dev/eslint-plugin-ai-guard) — ESLint rules for AI-written JS/TS wired in through `PostToolUse`/`Stop`/`PreToolUse` hooks that feed lint findings back after each edit, block finishing on weakened tests, ask before `git commit --no-verify`, and optionally check npm packages for typosquats before install; also covers Cursor and Codex.
 - [carlrannaberg/claudekit](https://github.com/carlrannaberg/claudekit) — toolkit of custom hooks/commands including lint/format/test gate hooks.
 - [ckorhonen/jev-lint](https://github.com/ckorhonen/jev-lint) — fuzzy linting hook that checks Claude Code and Codex edits against team standards and test-hygiene rules, returning findings to the agent.
