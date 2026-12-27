@@ -78,6 +78,7 @@ Hooks that block destructive commands, exfiltration attempts, or unsafe file acc
 - [wangbooth/Claude-Code-Guardrails](https://github.com/wangbooth/Claude-Code-Guardrails) — protective hooks preventing accidental code loss via branch protection, automatic checkpointing, and safe commit squashing.
 - [yomachichi/operator-guardrails](https://github.com/yomachichi/operator-guardrails) — `PreToolUse` hook (also packaged as a Claude Code plugin) that blocks money-moving shell commands (ad budgets, refunds, Stripe calls, discount codes) unless they run through a wrapper you approve, refuses destructive ones (`DROP TABLE`, `rm -rf` on root/home, force-push to `main`), and halts all spending while a `STOP` file exists; stdlib Python, no network.
 - [yurukusa/cc-safe-setup](https://github.com/yurukusa/cc-safe-setup) — interactive installer for `PreToolUse`/`PostToolUse`/`SessionStart`/`Stop`/`SubagentStop` hooks that block destructive commands (`rm -rf`, force-push, `git reset --hard`, secret writes) at the tool boundary, with plugin variants for git protection, credential guarding, and token budgets.
+- [Alook Claude Code Guardrails & Hooks Builder](https://alook.ai/tools/claude-code-guardrails-builder) — Free browser-local simulator for testing `deny > ask > allow` bash rules, validating `settings.json`, and exporting `PreToolUse` safety hooks with zero network uploads.
 
 ## Notification Hooks
 
