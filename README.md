@@ -83,6 +83,7 @@ Hooks that block destructive commands, exfiltration attempts, or unsafe file acc
 
 Send a ping to Slack, Telegram, desktop notification center, etc. when Claude needs input or finishes a task.
 
+- [51909058-cpu/ai-state-dock](https://github.com/51909058-cpu/ai-state-dock) — uses Claude Code hooks to show a speech bubble on Windows when input is needed, ignoring `idle_prompt` and `auth_success` notifications.
 - [777genius/agent-notifications](https://github.com/777genius/agent-notifications) — sends desktop and webhook alerts from Claude Code lifecycle hooks, with sounds and click-to-focus on macOS, Linux and Windows.
 - [ac-bridge/claude-codex-notify-hooks](https://github.com/ac-bridge/claude-codex-notify-hooks) — zero-dependency Windows, macOS, Linux, and ntfy.sh phone notification hooks, custom `statusLine` scripts, safer permission presets, and a read-only `hook-doctor.mjs` for Claude Code and Codex.
 - [disler/claude-code-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery) — includes `Notification` and `Stop` hook examples with TTS + desktop notification dispatch.
