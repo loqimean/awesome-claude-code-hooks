@@ -97,6 +97,7 @@ Send a ping to Slack, Telegram, desktop notification center, etc. when Claude ne
 - [disler/claude-code-hooks-multi-agent-observability](https://github.com/disler/claude-code-hooks-multi-agent-observability) — real-time dashboard for monitoring multiple Claude Code agents via hook event tracking.
 - [hansipie/ecotokens](https://github.com/hansipie/ecotokens) — `PreToolUse`/`PostToolUse` hooks filter and compress shell output, file reads, and grep results before they hit the model, with a TUI dashboard tracking token savings per project.
 - [noambrand/ai-time-estimator](https://github.com/noambrand/ai-time-estimator) — a `Stop` hook scores every "how long will this take?" estimate against the session transcript, so the estimator's ranges are measured on your machine and correct themselves.
+- [ostapondo/agent-aftermath](https://github.com/ostapondo/agent-aftermath) — `SessionStart`, `PostToolUse` and `Stop` hooks that compare your computer before and after a session, and ask Claude to clean up or explain the files, packages, processes and git worktrees it left behind.
 
 ## Git & Commit Hooks
 
